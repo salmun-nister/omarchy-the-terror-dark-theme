@@ -1,4 +1,10 @@
+<div align="center">
+
 # The Terror Dark
+
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge.svg)](https://themes.omarchy.org/themes/the-terror-dark)
+
+</div>
 
 A moody, dark Omarchy theme drawn from polar night, bilge iron, abyssal lead, moonlit snow, tallow lantern amber, and signal oxblood. It features 18 original pen-and-ink and watercolor nocturne wallpapers inspired by the 1845 Franklin expedition and *The Terror*.
 
